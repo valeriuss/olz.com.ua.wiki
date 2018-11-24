@@ -1,1 +1,1 @@
-Welcome to the olz.com.ua wiki!
+Welcome to the [olz.com.ua](https://olz.com.ua) wiki!
